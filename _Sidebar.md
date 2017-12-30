@@ -13,4 +13,4 @@
 
 8. **[Integration with JDBC](./8.-Integration-with-JDBC)**<br/>
 9. **[Additional features](./9.-additional-features)**<br/>
-10. **[Dependency list](./15.-Dependency-list)**<br/>
+10. **[Dependency list](./10.-Dependency-list)**<br/>
